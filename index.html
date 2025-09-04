@@ -1,27 +1,136 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-  <title>Abdul Rehman - Cybersecurity Specialist</title>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Abdul Rehman — Cybersecurity Portfolio</title>
+  <meta name="description" content="Cybersecurity Specialist with hands-on experience in enterprise security, SOC tools, and vulnerability management." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#0f172a;--muted:#94a3b8;--card:#0b1224;--accent:#38bdf8;--text:#e2e8f0;--chip:#1f2a44;}
+    *{box-sizing:border-box} body{margin:0;font-family:Inter,system-ui,Segoe UI,Roboto,Helvetica,Arial,sans-serif;background:linear-gradient(180deg,#0b1224 0%,#0f172a 100%);color:var(--text)}
+    a{color:var(--accent);text-decoration:none} a:hover{text-decoration:underline}
+    .wrap{max-width:980px;margin:0 auto;padding:24px}
+    header{display:flex;flex-direction:column;gap:16px;padding:32px 0;border-bottom:1px solid #1e293b}
+    .name{font-size:34px;font-weight:800;letter-spacing:.3px}
+    .subtitle{color:var(--muted)}
+    .btns{display:flex;gap:12px;flex-wrap:wrap}
+    .btn{display:inline-block;padding:10px 14px;border-radius:10px;background:var(--chip);border:1px solid #23314f}
+    .btn.primary{background:var(--accent);color:#081018;border:none}
+    section{padding:28px 0;border-bottom:1px solid #1e293b}
+    h2{margin:0 0 14px;font-size:22px}
+    .grid{display:grid;gap:14px}
+    @media(min-width:800px){.grid.cols-2{grid-template-columns:1fr 1fr}}
+    .card{background:var(--card);border:1px solid #1f2a44;border-radius:14px;padding:16px}
+    .title{font-weight:600}
+    .muted{color:var(--muted)}
+    ul{margin:10px 0 0 18px}
+    .chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
+    .chip{background:var(--chip);border:1px solid #23314f;border-radius:999px;padding:6px 10px;font-size:12px}
+    footer{padding:22px 0;color:var(--muted);font-size:14px}
+  </style>
 </head>
 <body>
-  <h1>Abdul Rehman</h1>
-  <p>Cybersecurity Specialist | SOC Analyst | IT Infrastructure Security</p>
+  <div class="wrap">
+    <header>
+      <div class="name">Abdul Rehman</div>
+      <div class="subtitle">Cybersecurity Specialist · SOC / Threat Detection · GDPR-Compliant Infrastructure</div>
+      <div class="btns">
+        <a class="btn primary" href="mailto:ar00992017@gmail.com">Contact me</a>
+        <a class="btn" href="https://www.linkedin.com/in/abdulrehman099" target="_blank" rel="noopener">LinkedIn</a>
+        <!-- Replace the link below with a PDF in your repo named cv.pdf -->
+        <a class="btn" href="./cv.pdf" target="_blank" rel="noopener">Download CV (PDF)</a>
+        <span class="btn">Turin, Italy · +39 351 656 5042</span>
+      </div>
+    </header>
 
-  <h2>About Me</h2>
-  <p>I specialize in enterprise security systems, threat detection, and vulnerability management. Certified in Palo Alto, Cisco, and Veeam.</p>
+    <section id="about">
+      <h2>About me</h2>
+      <p>
+        Cybersecurity Specialist with hands-on experience in enterprise security systems, threat detection,
+        and vulnerability management. Skilled with Palo Alto Cortex (XSIAM, XDR, XSOAR), Libraesva Email
+        Security, and GDPR compliance. Certified in Palo Alto, Cisco, Veeam. Seeking opportunities in SOC
+        Analysis or Cybersecurity Engineering.
+      </p>
+    </section>
 
-  <h2>Projects</h2>
-  <ul>
-    <li>Email Security Deployment – Reduced phishing by 40%</li>
-    <li>Network Vulnerability Assessment – Reduced risks by 25%</li>
-    <li>Corporate Network Design – VPN, IDS, Firewall rules</li>
-  </ul>
+    <section id="experience">
+      <h2>Experience</h2>
+      <div class="card">
+        <div class="title">Junior Information Security Manager — Italconsulta Srl <span class="muted">· Monza, Italy · Oct 2024 – Feb 2025</span></div>
+        <ul>
+          <li>Deployed Libraesva ESG, DKIM, PhishBrain, Archiver → reduced phishing/spam by &gt;40%.</li>
+          <li>Integrated email security with existing infrastructure, improving GDPR compliance and insider-threat visibility.</li>
+          <li>Ran network-wide vulnerability assessments; mitigated critical findings.</li>
+          <li>Compared Cortex XDR/XSIAM/XSOAR; contributed to cloud/Kubernetes protection with Veeam.</li>
+        </ul>
+      </div>
+    </section>
 
-  <h2>Certifications</h2>
-  <p>Palo Alto, Cisco, Veeam, Libraesva</p>
+    <section id="projects">
+      <h2>Selected projects</h2>
+      <div class="grid cols-2">
+        <div class="card">
+          <div class="title">Enterprise Email Security Deployment — Italconsulta</div>
+          <p>Implemented Libraesva stack and integrated with existing IT, ensuring seamless operations and better GDPR compliance.</p>
+          <div class="chips"><span class="chip">Libraesva ESG</span><span class="chip">DKIM</span><span class="chip">PhishBrain</span><span class="chip">Archiver</span></div>
+        </div>
+        <div class="card">
+          <div class="title">Network Vulnerability Assessment — Italconsulta</div>
+          <p>Comprehensive assessment with actionable report → ~25% reduction in security risks.</p>
+          <div class="chips"><span class="chip">Vuln Scanning</span><span class="chip">Reporting</span><span class="chip">Risk Reduction</span></div>
+        </div>
+        <div class="card">
+          <div class="title">Corporate Network Design — Arc Innovations</div>
+          <p>Designed a secure network using VPN, Snort IDS, and firewall policies; improved segmentation and secure access.</p>
+          <div class="chips"><span class="chip">VPN</span><span class="chip">Snort</span><span class="chip">Firewall Rules</span></div>
+        </div>
+      </div>
+    </section>
 
-  <h2>Contact</h2>
-  <p>Email: ar00992017@gmail.com | 
-     <a href="https://www.linkedin.com/in/abdulrehman099">LinkedIn</a></p>
+    <section id="skills">
+      <h2>Skills</h2>
+      <div class="grid cols-2">
+        <div class="card">
+          <div class="title">Cybersecurity & Tools</div>
+          <p>Palo Alto Cortex (XSIAM, XDR, XSOAR), Libraesva ESG/PhishBrain/Archiver, Wireshark, Snort.</p>
+        </div>
+        <div class="card">
+          <div class="title">Networking & Systems</div>
+          <p>TCP/IP, DNS, DHCP, VLANs, Firewalls; Linux, VMware, Git, Packet Tracer.</p>
+        </div>
+        <div class="card">
+          <div class="title">Programming & Databases</div>
+          <p>Python, C, Java, Bash, Matlab; MySQL, SQL schema design.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="certs-edu">
+      <h2>Certifications & Education</h2>
+      <div class="grid cols-2">
+        <div class="card">
+          <div class="title">Certifications</div>
+          <ul>
+            <li><b>Palo Alto:</b> XSIAM SPS, XSOAR Sales, XDR Specialization, SOAR Engineer</li>
+            <li><b>Veeam:</b> Kubernetes Data Protection; Cybersecurity & Disaster Recovery; Sales & Technical Sales (Cloud, SaaS, DR)</li>
+            <li><b>Cisco:</b> Network Technician Career Path</li>
+            <li><b>Libraesva:</b> ESG (Email Security Gateway), Email Archiver</li>
+          </ul>
+        </div>
+        <div class="card">
+          <div class="title">Education</div>
+          <p><b>Politecnico di Torino</b> — Bachelor’s in Computer Engineering <span class="muted">· Graduation: Mar 2025</span></p>
+          <p><b>Languages:</b> English C1 · Italian B1</p>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      © <span id="y"></span> Abdul Rehman · <a href="mailto:ar00992017@gmail.com">ar00992017@gmail.com</a> · <a href="https://www.linkedin.com/in/abdulrehman099" target="_blank" rel="noopener">LinkedIn</a>
+    </footer>
+  </div>
+  <script>document.getElementById('y').textContent = new Date().getFullYear()</script>
 </body>
 </html>
